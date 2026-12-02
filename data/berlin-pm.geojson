@@ -2435,6 +2435,20 @@
             "name" : "2026-10-28 : Tuans H\u00fctte : Dircksenstr. 40 : Mitte : 7"
          },
          "type" : "Feature"
+      },
+      {
+         "geometry" : {
+            "coordinates" : [
+               "13.415975",
+               "52.544444"
+            ],
+            "type" : "Point"
+         },
+         "properties" : {
+            "cat" : "X",
+            "name" : "2026-12-02 : Mido Fuji : Pappelallee 22 : Prenzlauer Berg : 5"
+         },
+         "type" : "Feature"
       }
    ],
    "type" : "FeatureCollection"

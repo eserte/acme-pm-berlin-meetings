@@ -2242,5 +2242,13 @@
         </coordinates>
       </Point>
     </Placemark>
+    <Placemark>
+      <name>2026-12-02 : Mido Fuji : Pappelallee 22 : Prenzlauer Berg : 5</name>
+      <Point>
+        <coordinates>
+13.415975,52.544444
+        </coordinates>
+      </Point>
+    </Placemark>
   </Document>
 </kml>
